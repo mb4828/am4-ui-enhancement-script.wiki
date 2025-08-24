@@ -1,4 +1,6 @@
-Here are some step by step instructions for creating your aircraft livery using Pixlr. Similar steps would likely apply in other editors, such as Photoshop.
+Here are some step by step instructions for creating your aircraft livery using [Pixlr](https://pixlr.com). Similar steps would likely apply in other editors, such as Photoshop.
+
+![B738 created using Pixlr](https://i.ibb.co/QjXFfS3h/B738.png)
 
 ## Instructions
 
