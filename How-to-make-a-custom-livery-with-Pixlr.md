@@ -17,7 +17,7 @@ Download a white tail template of the aircraft you want to create the livery for
 1. Open the template image in Pixlr
 1. From the **Toolbar** on the left side, select the **Wand Select** tool and set the **Tolerance** to 10
 1. Click on the background of the template and press the <kbd>Delete</kbd> key to remove it
-1. Select the **Crop** tool, use it to crop out either the top or bottom plane from the template, and click Apply
+1. Select the **Crop** tool, use it to crop out either the top or bottom plane from the template, and click **Apply**
 1. If there are leftovers visible from the plane that was cropped out, you can use the **Marquee Select** or **Lasso Select** tools to select and remove them by pressing <kbd>Delete</kbd>
 1. Optionally, to flip the image so it faces the other way, from the **Menu Bar** select **Image > Canvas rotation > Flip horizontal**
 
