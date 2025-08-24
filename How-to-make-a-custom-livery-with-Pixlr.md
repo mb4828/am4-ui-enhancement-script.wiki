@@ -26,8 +26,8 @@ Download a white tail template of the aircraft you want to create the livery for
 ### Setup mask and multiply layers
 
 1. From the **Layer Panel** on the right side, select the Background layer. Press <kbd>Ctrl+D</kbd> to duplicate it
-1. Right-click on the newly created Background Copy layer and set the Blend Mode to **Mask**
-1. Next, right-click on the Background layer and set the Blend Mode to **Multiply**
+1. Right-click on the newly created Background Copy layer and set the **Blend Mode** to **Mask**
+1. Next, right-click on the Background layer and set the **Blend Mode** to **Multiply**
 
 ![Ex 2](https://i.ibb.co/HT0jr5BZ/Screenshot-2025-08-24-at-1-13-29-PM.png)
 
