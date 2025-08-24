@@ -26,9 +26,7 @@ Download a white tail template of the aircraft you want to create the livery for
 1. Right-click on the newly created Background Copy layer and set the Blend Mode to **Mask**
 1. Next, right-click on the Background layer and set the Blend Mode to **Multiply**
 
-
 ![Ex 2](https://i.ibb.co/HT0jr5BZ/Screenshot-2025-08-24-at-1-13-29-PM.png)
-
 
 ### Create your livery and export it
 
