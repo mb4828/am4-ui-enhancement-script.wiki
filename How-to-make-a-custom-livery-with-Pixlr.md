@@ -4,7 +4,7 @@
 
 > Example livery I created using Pixlr
 
-Here are some step by step instructions for creating your aircraft livery using [Pixlr](https://pixlr.com). Similar steps would likely apply in other editors, such as Photoshop.
+Here are some step by step instructions for creating your aircraft livery using [Pixlr](https://pixlr.com). Similar steps would likely apply in other editors, such as Photoshop, but Pixlr is free 😊
 
 ## Instructions
 
