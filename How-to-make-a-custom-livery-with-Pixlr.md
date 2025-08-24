@@ -22,7 +22,7 @@ Download a white tail template of the aircraft you want to create the livery for
 
 ### Setup mask and multiply layers
 
-1. From the Layer panel on the right side, select the Background layer. Press <kbd>Ctrl+D</kbd> to duplicate it
+1. From the **Layer Panel** on the right side, select the Background layer. Press <kbd>Ctrl+D</kbd> to duplicate it
 1. Right-click on the newly created Background Copy layer and set the Blend Mode to **Mask**
 1. Next, right-click on the Background layer and set the Blend Mode to **Multiply**
 
@@ -30,6 +30,6 @@ Download a white tail template of the aircraft you want to create the livery for
 
 ### Create your livery and export it
 
-1. If you've set up the mask and multiply layers correctly, anything placed beneath them in the Layer panel will appear as if it's painted on the side of the aircraft
+1. If you've set up the mask and multiply layers correctly, anything placed beneath them in the Layer panel will appear as if it's painted on the aircraft
 1. You can now use the editing tools to insert images, paint colors, or any design you'd like to make for your livery
 1. Once finished, press <kbd>Ctrl+S</kbd> to save your livery. Make sure to save it as a PNG with Transparency on
