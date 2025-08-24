@@ -1,3 +1,5 @@
+## Introduction
+
 ![B738](https://i.ibb.co/QjXFfS3h/B738.png)
 
 > Example livery I created using Pixlr
@@ -13,7 +15,7 @@ Download a white tail template of the aircraft you want to create the livery for
 ### Remove background and crop
 
 1. Open the template image in Pixlr
-1. From the Toolbar on the left side, select the **Wand Select Tool** and set the Tolerance to 10
+1. From the **Toolbar** on the left side, select the **Wand Select Tool** and set the Tolerance to 10
 1. Click on the background of the template and press the <kbd>Delete</kbd> key to remove it
 1. Select the **Crop Tool**, use it to crop out either the top or bottom plane from the template, and click Apply
 1. If there are leftovers visible from the plane that was cropped out, you can use the **Marquee Select** or **Lasso Select** tools to select and remove them by pressing <kbd>Delete</kbd>
@@ -32,5 +34,6 @@ Download a white tail template of the aircraft you want to create the livery for
 ### Create your livery and export it
 
 1. If you've set up the mask and multiply layers correctly, anything placed beneath them in the Layer panel will appear as if it's painted on the aircraft
+1. To set the base color of your livery, use the **Shape Tool** to insert a colored rectangle that covers the entire image. Position it below the background layers in the Layer panel, and it should appear as if the aircraft has been painted that color
 1. You can now use the editing tools to insert images, paint colors, or any design you'd like to make for your livery
 1. Once finished, press <kbd>Ctrl+S</kbd> to save your livery. Make sure to save it as a PNG with Transparency on
