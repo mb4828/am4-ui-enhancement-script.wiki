@@ -18,7 +18,9 @@ Download a white tail template of the aircraft you want to create the livery for
 1. Select the **Crop Tool**, use it to crop out either the top or bottom plane from the template, and click Apply
 1. If there are leftovers visible from the plane that was cropped out, you can use the **Marquee Select** or **Lasso Select** tools to select and remove them by pressing <kbd>Delete</kbd>
 
+
 ![Ex 1](https://i.ibb.co/p61nRLN1/Screenshot-2025-08-24-at-1-13-11-PM.png)
+
 
 ### Setup mask and multiply layers
 
@@ -26,7 +28,9 @@ Download a white tail template of the aircraft you want to create the livery for
 1. Right-click on the newly created Background Copy layer and set the Blend Mode to **Mask**
 1. Next, right-click on the Background layer and set the Blend Mode to **Multiply**
 
+
 ![Ex 2](https://i.ibb.co/HT0jr5BZ/Screenshot-2025-08-24-at-1-13-29-PM.png)
+
 
 ### Create your livery and export it
 
