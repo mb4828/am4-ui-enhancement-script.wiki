@@ -1,5 +1,7 @@
 ## Introduction
 
+<img src="https://i.ibb.co/QjXFfS3h/B738.png" alt="B738" border="0">
+
 Here are some step by step instructions for creating your aircraft livery using [Pixlr](https://pixlr.com). Similar steps would likely apply in other editors, such as Photoshop, but Pixlr is free 😊
 
 ## Instructions
